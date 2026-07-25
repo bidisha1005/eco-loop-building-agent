@@ -1,0 +1,42 @@
+[
+  [
+    "baseline",
+    {
+      "output_directory": "/Users/sunny/Desktop/bidisha/honeywell/EnergyPlus-MCP/energyplus-mcp-server/outputs/5ZoneAirCooled_simulation_20260725_063546",
+      "total_electricity_kwh": 42630.0268,
+      "num_timesteps": 12
+    }
+  ],
+  [
+    "iteration_1",
+    {
+      "output_directory": "/Users/sunny/Desktop/bidisha/honeywell/EnergyPlus-MCP/energyplus-mcp-server/outputs/5ZoneAirCooled_simulation_20260725_063552",
+      "total_electricity_kwh": 37795.636,
+      "num_timesteps": 12
+    }
+  ],
+  [
+    "iteration_2",
+    {
+      "output_directory": "/Users/sunny/Desktop/bidisha/honeywell/EnergyPlus-MCP/energyplus-mcp-server/outputs/5ZoneAirCooled_simulation_20260725_063558",
+      "total_electricity_kwh": 36340.5229,
+      "num_timesteps": 12
+    }
+  ],
+  [
+    "iteration_3",
+    {
+      "output_directory": "/Users/sunny/Desktop/bidisha/honeywell/EnergyPlus-MCP/energyplus-mcp-server/outputs/5ZoneAirCooled_simulation_20260725_063603",
+      "total_electricity_kwh": 39259.7074,
+      "num_timesteps": 12
+    }
+  ],
+  [
+    "iteration_4",
+    {
+      "output_directory": "/Users/sunny/Desktop/bidisha/honeywell/EnergyPlus-MCP/energyplus-mcp-server/outputs/5ZoneAirCooled_simulation_20260725_063609",
+      "total_electricity_kwh": 39994.195,
+      "num_timesteps": 12
+    }
+  ]
+]
