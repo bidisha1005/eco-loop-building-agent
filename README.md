@@ -88,7 +88,7 @@ flowchart TD
 
 ## 🔄 System Workflow
 
-1. **Baseline Initialization**: The engine resets the IDF file from master stock defaults (`10.0 W/m²` Equipment, `9.0 W/m²` Lighting) and executes a baseline EnergyPlus simulation.
+1. **Baseline Initialization**: The engine resets the IDF file from master stock defaults (`10.0 W/m²` Equipment, `15.0 W/m²` Lighting / 7,500 W total) and executes a baseline EnergyPlus simulation.
 2. **Python Precomputation**:
    - Calculates meter electricity consumption (`kWh`) and average zone temperature (`°C`).
    - Evaluates boolean limit flags (`equipment_at_min`, `lighting_at_min`).
@@ -250,7 +250,7 @@ python eco_loop.py
 | :--- | :---: | :---: | :---: |
 | **Total Building Electricity (kWh)** | 41,469.75 kWh | **23,780.85 kWh** | **-42.65%** |
 | **Equipment Power Density** | 10.0 W/m² | 8.5 W/m² | -15.0% |
-| **Lighting Power Density** | 9.0 W/m² | 6.0 W/m² | -33.3% |
+| **Lighting Power Density** | 15.0 W/m² | 6.0 W/m² | -60.0% |
 | **Average Zone Temperature** | 21.92°C | 21.69°C | **100% Comfort Compliant (21–24°C)** |
 | **Optimization Trajectory Regressions** | N/A | **0 Regressions** | Monotonic Convergence |
 

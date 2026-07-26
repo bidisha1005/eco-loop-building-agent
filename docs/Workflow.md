@@ -42,7 +42,7 @@ The EcoLoop AI workflow operates as an autonomous, closed-loop feedback control 
 ## State Transition Rules
 
 1. **State: `baseline` (Iteration 0)**
-   - IDF reset to pristine defaults (Equipment = 10.0 W/m², Lighting = 9.0 W/m²).
+   - IDF reset to pristine defaults (Equipment = 10.0 W/m², Lighting = 15.0 W/m² / 7,500 W total).
    - Establishes initial reference energy `baseline_kwh`.
 
 2. **State: `exploration` (Priority 5 Active)**

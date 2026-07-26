@@ -482,7 +482,7 @@ async def run_full_simulation_loop(
         "timestamp": datetime.now().isoformat(),
         "significant_change_detected": None,
         "action_source": "baseline",
-        "llm_reasoning": "Unmodified baseline run — stock office defaults (Equipment = 10.0 W/m², Lighting = 9.0 W/m²).",
+        "llm_reasoning": "Unmodified baseline run — stock office defaults (Equipment = 10.0 W/m², Lighting = 15.0 W/m² (7,500 W total)).",
         "action": None,
         "raw_llm_proposal": None,
         "previous_action": None,
