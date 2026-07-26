@@ -255,14 +255,6 @@ python eco_loop.py
 
 ---
 
-## 🔮 Future Work
-
-- **Chiller & Air Loop Control**: Expanding MCP tool modifications to HVAC supply water temperatures and variable air volume (VAV) fan speeds.
-- **Weather-Aware Foresight**: Integrating multi-hour EPW weather forecasts into the LLM prompt context block.
-- **Multi-Zone Independent Vector Control**: Allowing zone-by-zone equipment and lighting power density optimization.
-
----
-
 ## 📜 License
 
 This project is licensed under the MIT License — see the [License.txt](License.txt) file for details.
