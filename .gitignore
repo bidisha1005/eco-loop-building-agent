@@ -182,6 +182,5 @@ frontend/dist/
 .venv/
 __pycache__/
 .env
-idf_versions/
 energyplus-mcp-server/sample_files/*_working.idf
 energyplus-mcp-server/sample_files/*_copy.idf
