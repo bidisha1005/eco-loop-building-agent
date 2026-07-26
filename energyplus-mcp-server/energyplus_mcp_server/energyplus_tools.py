@@ -2685,7 +2685,7 @@ class EnergyPlusManager:
                     'expandobjects': expandobjects,
                     'output_prefix': Path(resolved_idf_path).stem,
                     'output_suffix': 'C',  # Capital suffix style
-                    'verbose': 'v'  # Verbose output
+                    'verbose': 'q'  # Quiet output to preserve MCP stdio JSON-RPC stream
                 }
                 
                 # Add weather file to options if provided
@@ -2695,9 +2695,15 @@ class EnergyPlusManager:
                 logger.info("Starting EnergyPlus simulation...")
                 start_time = datetime.now()
                 
-                # Run the simulation
+                # Run the simulation (redirect sys.stdout to sys.stderr during run so ReadVarsESO prints to stderr, preserving JSON-RPC stdout)
                 try:
-                    result = idf.run(**simulation_options)
+                    import sys
+                    old_stdout = sys.stdout
+                    try:
+                        sys.stdout = sys.stderr
+                        result = idf.run(**simulation_options)
+                    finally:
+                        sys.stdout = old_stdout
                     end_time = datetime.now()
                     duration = end_time - start_time
                     

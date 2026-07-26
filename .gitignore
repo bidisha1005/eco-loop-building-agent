@@ -175,3 +175,13 @@ cython_debug/
 
 # For simulation outputs
 energyplus-mcp-server/outputs/
+outputs/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.venv/
+__pycache__/
+.env
+idf_versions/
+energyplus-mcp-server/sample_files/*_working.idf
+energyplus-mcp-server/sample_files/*_copy.idf

@@ -2090,7 +2090,7 @@ ElectricEquipment,
     EQUIP-1,                  !- Schedule Name
     Watts/Area,               !- Design Level Calculation Method
     1056,                     !- Design Level
-    9,                        !- Watts per Floor Area
+    10,                       !- Watts per Floor Area
     ,                         !- Watts per Person
     0,                        !- Fraction Latent
     0.3,                      !- Fraction Radiant
@@ -2102,7 +2102,7 @@ ElectricEquipment,
     EQUIP-1,                  !- Schedule Name
     Watts/Area,               !- Design Level Calculation Method
     456,                      !- Design Level
-    9,                        !- Watts per Floor Area
+    10,                       !- Watts per Floor Area
     ,                         !- Watts per Person
     0,                        !- Fraction Latent
     0.3,                      !- Fraction Radiant
@@ -2114,7 +2114,7 @@ ElectricEquipment,
     EQUIP-1,                  !- Schedule Name
     Watts/Area,               !- Design Level Calculation Method
     1056,                     !- Design Level
-    9,                        !- Watts per Floor Area
+    10,                       !- Watts per Floor Area
     ,                         !- Watts per Person
     0,                        !- Fraction Latent
     0.3,                      !- Fraction Radiant
@@ -2126,7 +2126,7 @@ ElectricEquipment,
     EQUIP-1,                  !- Schedule Name
     Watts/Area,               !- Design Level Calculation Method
     456,                      !- Design Level
-    9,                        !- Watts per Floor Area
+    10,                       !- Watts per Floor Area
     ,                         !- Watts per Person
     0,                        !- Fraction Latent
     0.3,                      !- Fraction Radiant
@@ -2138,7 +2138,7 @@ ElectricEquipment,
     EQUIP-1,                  !- Schedule Name
     Watts/Area,               !- Design Level Calculation Method
     1976,                     !- Design Level
-    9,                        !- Watts per Floor Area
+    10,                       !- Watts per Floor Area
     ,                         !- Watts per Person
     0,                        !- Fraction Latent
     0.3,                      !- Fraction Radiant
@@ -3931,6 +3931,11 @@ Output:Variable,
 Output:Variable,
     *,                        !- Key Value
     Pump Outlet Temperature,    !- Variable Name
+    hourly;                   !- Reporting Frequency
+
+OUTPUT:VARIABLE,
+    *,                        !- Key Value
+    Zone Mean Air Temperature,    !- Variable Name
     hourly;                   !- Reporting Frequency
 
 Output:Meter:MeterFileOnly,
