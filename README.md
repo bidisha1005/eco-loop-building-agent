@@ -207,7 +207,7 @@ cd frontend
 npm install
 npm run dev
 ```
-Open [http://localhost:5173](http://localhost:5173) in your browser to view the interactive dashboard and trigger optimization runs.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the interactive dashboard and trigger optimization runs.
 
 ### Option B: Standalone CLI Loop
 
