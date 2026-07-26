@@ -1,6 +1,6 @@
 # EcoLoop AI — Autonomous Building Energy Management Agent
 
-> **EcoLoop AI** is an autonomous closed-loop building energy management agent powered by an open-source LLM (Llama 3.1 8B via Groq) and the EnergyPlus Model Context Protocol (MCP) server. It optimizes building electricity consumption while strictly maintaining occupant thermal comfort (21.0–24.0°C) and operational office standards.
+> **EcoLoop AI** is an autonomous closed-loop building energy management agent powered by an open-source LLM (Llama 3.1 8B via Groq) and the open-source [LBNL-ETA EnergyPlus-MCP Server](https://github.com/LBNL-ETA/EnergyPlus-MCP). It optimizes building electricity consumption while strictly maintaining occupant thermal comfort (21.0–24.0°C) and operational office standards.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -22,7 +22,7 @@
 - [Demo Instructions](#-demo-instructions)
 - [Example Optimization Loop](#-example-optimization-loop)
 - [Empirical Results](#-empirical-results)
-- [Future Work](#-future-work)
+- [Acknowledgements](#-acknowledgements--credits)
 - [License](#-license)
 
 ---
@@ -108,7 +108,8 @@ flowchart TD
 ## 🛠️ Technologies Used
 
 - **AI Core**: Groq Cloud API (`llama-3.1-8b-instant`)
-- **Simulation**: EnergyPlus 26.1.0 (via Docker container)
+- **Simulation Engine**: EnergyPlus 26.1.0 (via Docker container)
+- **MCP Tool Server**: Based on open-source [LBNL-ETA EnergyPlus-MCP Server](https://github.com/LBNL-ETA/EnergyPlus-MCP) by Lawrence Berkeley National Laboratory
 - **Protocol**: Model Context Protocol (MCP) Python SDK
 - **Backend Framework**: FastAPI (Uvicorn server)
 - **Data Analysis**: Pandas, NumPy
@@ -252,6 +253,12 @@ python eco_loop.py
 | **Lighting Power Density** | 9.0 W/m² | 6.0 W/m² | -33.3% |
 | **Average Zone Temperature** | 21.92°C | 21.69°C | **100% Comfort Compliant (21–24°C)** |
 | **Optimization Trajectory Regressions** | N/A | **0 Regressions** | Monotonic Convergence |
+
+---
+
+## 🙏 Acknowledgements & Credits
+
+- **EnergyPlus MCP Server**: Built upon the open-source [EnergyPlus-MCP Server](https://github.com/LBNL-ETA/EnergyPlus-MCP) developed by **Lawrence Berkeley National Laboratory (LBNL-ETA)**, providing 35 standardized Model Context Protocol (MCP) tools for interacting with EnergyPlus thermal simulation models.
 
 ---
 
